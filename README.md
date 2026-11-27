@@ -13,13 +13,18 @@ S. No.	Components	Specification	Qty.
 UJT is the Uni Junction Transistor. It is a three-terminal device. The three terminals are emitter, base 1 and base 2. The equivalent circuit consists of two resistors, one variable resistor and one fixed resistor. The ratio of internal resistance is referred to as intrinsic stand-off ratio (η). It is defined as the ratio of the variable resistance to the total resistance.
 Due to the existing PN junction, there will be a voltage drop. If voltage is applied to the emitter, the device will not turn on until the input voltage is less than the drop across the diode plus the drop at the variable resistance R1.
 When the device is turned on, holes move from emitter to base resulting in a current flow. Due to the sudden increase in charge concentration in the base region, conductivity increases. This causes a drop at base 1. If we further increase the emitter voltage, the device undergoes saturation. Hence UJT has three operating regions: (i) cut-off region, (ii) negative resistance region and (iii) saturation region.
-4. CIRCUIT DIAGRAM
+4. SPICE SIMULATION
+   <img width="1920" height="1080" alt="Screenshot (50)" src="https://github.com/user-attachments/assets/b8b6db61-b110-458a-87e8-6922bf9aac8a" />
+
  
 Reference circuit diagram reproduced from the supplied record.
 5. UJT EQUIVALENT CIRCUIT
 The UJT equivalent circuit consists of the inter-base resistance RBB divided into two portions, RB1 and RB2, with the emitter PN junction represented by a diode.
 6. UJT CHARACTERISTIC CURVE
 The emitter characteristic is plotted between emitter voltage VE and emitter current IE. The curve contains the cut-off region, peak point, negative resistance region, valley point and saturation region.
+<img width="1920" height="1080" alt="Screenshot (48)" src="https://github.com/user-attachments/assets/b043c1b1-626b-400f-9bd6-17629cc9e9a6" />
+<img width="1920" height="1080" alt="Screenshot (49)" src="https://github.com/user-attachments/assets/c74d09d6-f819-447d-97ca-c3ae7b197abc" />
+
  
 Reference model graph from the supplied record.
 7. PROCEDURE
